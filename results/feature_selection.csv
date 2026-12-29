@@ -1,0 +1,14 @@
+Feature,RFE rank,RFE selected,Final selected
+area,1,True,True
+bedrooms,1,True,False
+bathrooms,1,True,True
+stories,1,True,True
+parking,1,True,True
+mainroad,1,True,True
+guestroom,1,True,False
+basement,1,True,True
+hotwaterheating,1,True,True
+airconditioning,1,True,True
+prefarea,1,True,True
+furnishing_semi-furnished,2,False,False
+furnishing_unfurnished,1,True,True

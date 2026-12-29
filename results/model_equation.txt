@@ -1,0 +1,1 @@
+Price = 263,855.71 +244.05 × area +1,121,774.83 × bathrooms +445,055.73 × stories +225,226.68 × parking +365,447.34 × mainroad +481,924.36 × basement +681,067.22 × hotwaterheating +813,998.88 × airconditioning +649,647.11 × prefarea -335,554.73 × furnishing_unfurnished
